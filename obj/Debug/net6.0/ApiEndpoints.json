@@ -1,0 +1,172 @@
+[
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "Getlibries",
+    "RelativePath": "api/document/allLibraries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IndexSearchAPI.Models.Library, IndexSearchAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "OauthCodeConsumer",
+    "RelativePath": "api/document/authorization",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "getIndexes",
+    "RelativePath": "api/document/getIndexes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[IndexSearchAPI.Models.IndexProperty, IndexSearchAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "IsAuthenticated",
+    "RelativePath": "api/document/isAuthenticated",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Boolean",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "getRedirectURL",
+    "RelativePath": "api/document/redirectURL",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "GetReportData",
+    "RelativePath": "api/document/reportData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reportData",
+        "Type": "IndexSearchAPI.Models.ReportData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "GetReportDataByPage",
+    "RelativePath": "api/document/reportDataByPage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reportData",
+        "Type": "IndexSearchAPI.Models.ReportData",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IndexSearchAPI.Controllers.documentController",
+    "Method": "ViewDocument",
+    "RelativePath": "api/document/viewDocument",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "documentData",
+        "Type": "IndexSearchAPI.Models.DocumentData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

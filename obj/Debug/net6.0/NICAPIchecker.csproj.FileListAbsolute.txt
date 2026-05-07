@@ -1,0 +1,106 @@
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\appsettings.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.exe
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.deps.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.runtimeconfig.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.pdb
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.AssemblyReference.cache
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfoInputs.cache
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfo.cs
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CoreCompileInputs.cache
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.NICAPIchecker.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.build.NICAPIchecker.props
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.NICAPIchecker.props
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.NICAPIchecker.props
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\scopedcss\bundle\NICAPIchecker.styles.css
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CopyComplete
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\refint\NICAPIchecker.dll
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.pdb
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.genruntimeconfig.cache
+C:\Users\Abhisheka(AbhishekaP\source\repos\api\NICAPIchecker\obj\Debug\net6.0\ref\NICAPIchecker.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\appsettings.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.exe
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.deps.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.runtimeconfig.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.pdb
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.AssemblyReference.cache
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfoInputs.cache
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfo.cs
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CoreCompileInputs.cache
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.NICAPIchecker.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.build.NICAPIchecker.props
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.NICAPIchecker.props
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.NICAPIchecker.props
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\scopedcss\bundle\NICAPIchecker.styles.css
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CopyComplete
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\refint\NICAPIchecker.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.pdb
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.genruntimeconfig.cache
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\obj\Debug\net6.0\ref\NICAPIchecker.dll
+C:\Users\Ishara(IsharaEranga)\Downloads\NIC\NIC\NICAPIchecker\bin\Debug\net6.0\Newtonsoft.Json.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\appsettings.Development.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\appsettings.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.exe
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.deps.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.runtimeconfig.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\NICAPIchecker.pdb
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.OpenApi.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Newtonsoft.Json.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.AssemblyReference.cache
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.GeneratedMSBuildEditorConfig.editorconfig
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfoInputs.cache
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.AssemblyInfo.cs
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CoreCompileInputs.cache
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cs
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.MvcApplicationPartsAssemblyInfo.cache
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets.build.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets.development.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.NICAPIchecker.Microsoft.AspNetCore.StaticWebAssets.props
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.build.NICAPIchecker.props
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.NICAPIchecker.props
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.NICAPIchecker.props
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\staticwebassets.pack.json
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\scopedcss\bundle\NICAPIchecker.styles.css
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.csproj.CopyComplete
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\refint\NICAPIchecker.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.pdb
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\NICAPIchecker.genruntimeconfig.cache
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\obj\Debug\net6.0\ref\NICAPIchecker.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.Caching.StackExchangeRedis.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+F:\Program Files\My pro\Enadoc\projects\Enadoc API\NICAPIchecker\bin\Debug\net6.0\StackExchange.Redis.dll

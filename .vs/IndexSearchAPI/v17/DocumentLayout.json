@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\helper\\enadocapihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:helper\\enadocapihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\helper\\ienadocapihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:helper\\ienadocapihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\indexproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\indexproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\documentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\documentdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\enadoctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\enadoctoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\data\\tokendataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:data\\tokendataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\data\\itokendataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:data\\itokendataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\models\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:models\\reportdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\indexsearchapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:indexsearchapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|f:\\program files\\my pro\\enadoc\\enadoc app\\developments\\apps\\nsb\\multiindexsearch\\indexsearchproject\\indexsearchapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94EC6ECB-5508-4A62-BFE2-CD2CE5EE72BB}|IndexSearchAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "documentController.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Controllers\\documentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\documentController.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Controllers\\documentController.cs",
+              "RelativeToolTip": "Controllers\\documentController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAnwDQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IndexProperty.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\IndexProperty.cs",
+              "RelativeDocumentMoniker": "Models\\IndexProperty.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\IndexProperty.cs",
+              "RelativeToolTip": "Models\\IndexProperty.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAnwCEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-10T04:17:37.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnadocApiHelper.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Helper\\EnadocApiHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\EnadocApiHelper.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Helper\\EnadocApiHelper.cs",
+              "RelativeToolTip": "Helper\\EnadocApiHelper.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAwwEsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEnadocApiHelper.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Helper\\IEnadocApiHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\IEnadocApiHelper.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Helper\\IEnadocApiHelper.cs",
+              "RelativeToolTip": "Helper\\IEnadocApiHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "documentData.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\documentData.cs",
+              "RelativeDocumentMoniker": "Models\\documentData.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\documentData.cs",
+              "RelativeToolTip": "Models\\documentData.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-10T04:17:37.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnadocToken.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\EnadocToken.cs",
+              "RelativeDocumentMoniker": "Models\\EnadocToken.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\EnadocToken.cs",
+              "RelativeToolTip": "Models\\EnadocToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TokenDataAccess.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Data\\TokenDataAccess.cs",
+              "RelativeDocumentMoniker": "Data\\TokenDataAccess.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Data\\TokenDataAccess.cs",
+              "RelativeToolTip": "Data\\TokenDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITokenDataAccess.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Data\\ITokenDataAccess.cs",
+              "RelativeDocumentMoniker": "Data\\ITokenDataAccess.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Data\\ITokenDataAccess.cs",
+              "RelativeToolTip": "Data\\ITokenDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Library.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\Library.cs",
+              "RelativeDocumentMoniker": "Models\\Library.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\Library.cs",
+              "RelativeToolTip": "Models\\Library.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReportData.cs",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\ReportData.cs",
+              "RelativeDocumentMoniker": "Models\\ReportData.cs",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Models\\ReportData.cs",
+              "RelativeToolTip": "Models\\ReportData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T04:17:37.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AQIAAAEAAAAAAAAAAADgvwsAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-10T04:17:37.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IndexSearchAPI.csproj",
+              "DocumentMoniker": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\IndexSearchAPI.csproj",
+              "RelativeDocumentMoniker": "IndexSearchAPI.csproj",
+              "ToolTip": "F:\\Program Files\\My pro\\Enadoc\\Enadoc app\\Developments\\apps\\NSB\\MultiIndexSearch\\IndexSearchProject\\IndexSearchAPI\\IndexSearchAPI.csproj",
+              "RelativeToolTip": "IndexSearchAPI.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-10-10T04:17:37.361Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
